@@ -1,1 +1,1 @@
-# odonto
+Este projeto foi criado para oferecer uma solução simples, eficiente e moderna para o gerenciamento de clínicas odontológicas. O sistema permite centralizar informações importantes, reduzir erros manuais e facilitar o fluxo de trabalho dos profissionais e da equipe administrativa.# odonto
